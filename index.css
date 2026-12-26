@@ -1,0 +1,12 @@
+:root {
+  color-scheme: dark;
+  font-family: 'Nunito', system-ui, sans-serif;
+  background: #1e1b2e;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { margin: 0; min-width: 100%; min-height: 100%; width: 100%; height: 100%; }
+body { overflow: hidden; background: #1e1b2e; }
+button, input, select, textarea { font: inherit; }
+button { touch-action: manipulation; }
+canvas { image-rendering: auto; }
